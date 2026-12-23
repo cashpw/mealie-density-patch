@@ -1,0 +1,157 @@
+food_name,density_g_per_ml,grams_per_us_cup,category,source,source_detail
+all purpose flour,0.507,120.0,flours_and_starches,king_arthur,All-purpose flour; 120 g/cup
+flour,0.507,120.0,flours_and_starches,king_arthur,Generic flour mapped to all-purpose; 120 g/cup
+bread flour,0.507,120.0,flours_and_starches,king_arthur,Bread flour; 120 g/cup
+cake flour,0.482,114.0,flours_and_starches,usda_fdc,Cake flour sifted/spooned; 114 g/cup
+whole-wheat flour,0.478,113.1,flours_and_starches,king_arthur,Whole wheat flour; 113 g/cup
+masa harina,0.482,114.0,flours_and_starches,usda_fdc,Corn masa flour; 114 g/cup
+cornmeal,0.583,137.9,flours_and_starches,usda_fdc,Yellow cornmeal; 138 g/cup
+cornstarch,0.541,128.0,flours_and_starches,usda_fdc,Cornstarch; 128 g/cup
+potato starch,0.676,159.9,flours_and_starches,usda_fdc,Potato starch; 160 g/cup
+mung bean flour,0.507,120.0,flours_and_starches,derived,Finely milled legume flour proxy; 120 g/cup
+mung bean protein isolate,0.507,120.0,flours_and_starches,derived,Fine dry protein powder proxy; 120 g/cup
+vital wheat gluten,0.609,144.1,flours_and_starches,king_arthur,Vital wheat gluten; 144 g/cup
+custard powder,0.541,128.0,flours_and_starches,derived,Cornstarch-based custard powder; 128 g/cup
+vanilla cake mix,0.507,120.0,flours_and_starches,derived,Dry cake mix flour-sugar blend; 120 g/cup
+flaxseed meal,0.423,100.1,flours_and_starches,king_arthur,Ground flaxseed meal; 100 g/cup
+bread crumb,0.456,107.9,flours_and_starches,usda_fdc,Dry bread crumbs; 108 g/cup
+graham cracker,0.423,100.1,flours_and_starches,king_arthur,Graham cracker crumbs; 100 g/cup
+sugar,0.845,199.9,sugars_and_syrups,king_arthur,Granulated white sugar; 200 g/cup
+brown sugar,0.900,212.9,sugars_and_syrups,king_arthur,Packed brown sugar; 213 g/cup
+light brown sugar,0.900,212.9,sugars_and_syrups,king_arthur,Packed light brown sugar; 213 g/cup
+dark brown sugar,0.900,212.9,sugars_and_syrups,king_arthur,Packed dark brown sugar; 213 g/cup
+powdered sugar,0.478,113.1,sugars_and_syrups,king_arthur,Confectioners sugar unsifted; 113 g/cup
+demerara sugar,0.930,220.0,sugars_and_syrups,king_arthur,Demerara/turbinado sugar; 220 g/cup
+coconut sugar,0.812,192.1,sugars_and_syrups,king_arthur,Coconut sugar; 192 g/cup
+maple sugar,0.660,156.1,sugars_and_syrups,king_arthur,Maple sugar; 156 g/cup
+honey,1.437,340.0,sugars_and_syrups,king_arthur,Liquid honey; 340 g/cup (FAO/INFOODS 1.42-1.44 g/ml)
+molasses,1.437,340.0,sugars_and_syrups,king_arthur,Molasses; 340 g/cup
+corn syrup,1.386,327.9,sugars_and_syrups,usda_fdc,Light or dark corn syrup; 328 g/cup
+maple syrup,1.320,312.3,sugars_and_syrups,king_arthur,Pure maple syrup; 312 g/cup
+agave nectar,1.420,336.0,sugars_and_syrups,usda_fdc,Agave syrup; 336 g/cup
+butter,0.959,226.9,dairy_and_fats,king_arthur,Salted butter; 227 g/cup (FAO/INFOODS 0.96 g/ml)
+unsalted butter,0.959,226.9,dairy_and_fats,king_arthur,Unsalted butter; 227 g/cup
+margarine,0.959,226.9,dairy_and_fats,fao_infoods,Table margarine; 227 g/cup (0.96 g/ml)
+shortening,0.866,204.9,dairy_and_fats,usda_fdc,Vegetable shortening; 205 g/cup
+cream cheese,0.960,227.1,dairy_and_fats,king_arthur,Cream cheese; 227 g/cup
+sour cream,0.960,227.1,dairy_and_fats,king_arthur,Sour cream; 227 g/cup
+yogurt,0.960,227.1,dairy_and_fats,king_arthur,Plain yogurt; 227 g/cup
+ricotta,1.040,246.1,dairy_and_fats,usda_fdc,Whole-milk ricotta cheese; 246 g/cup
+cottage cheese,0.955,225.9,dairy_and_fats,usda_fdc,Creamed cottage cheese; 226 g/cup
+frosting,0.960,227.1,dairy_and_fats,derived,Buttercream frosting; 227 g/cup
+condensed milk,1.293,305.9,dairy_and_fats,fao_infoods,Sweetened condensed milk; 306 g/cup (1.29 g/ml)
+whipped cream,0.507,120.0,dairy_and_fats,usda_fdc,Whipped heavy cream; 120 g/cup
+silken tofu,1.048,247.9,dairy_and_fats,usda_fdc,Silken tofu; 248 g/cup
+parmesan,0.423,100.1,cheeses,king_arthur,Grated parmesan cheese; 100 g/cup
+pecorino,0.423,100.1,cheeses,derived,Grated hard sheep cheese; 100 g/cup
+mozzarella,0.478,113.1,cheeses,king_arthur,Shredded mozzarella; 113 g/cup
+cheddar cheese,0.478,113.1,cheeses,king_arthur,Shredded cheddar; 113 g/cup
+extra-sharp cheddar,0.478,113.1,cheeses,king_arthur,Shredded cheddar; 113 g/cup
+gruyere,0.478,113.1,cheeses,king_arthur,Shredded gruyere; 113 g/cup
+fontina,0.478,113.1,cheeses,king_arthur,Shredded fontina; 113 g/cup
+monterey jack,0.478,113.1,cheeses,king_arthur,Shredded monterey jack; 113 g/cup
+pepper jack cheese,0.478,113.1,cheeses,king_arthur,Shredded pepper jack; 113 g/cup
+dutch cocoa powder,0.355,84.0,baking_add_ins,king_arthur,Dutch-process cocoa powder; 84 g/cup
+unsweetened cocoa powder,0.355,84.0,baking_add_ins,king_arthur,Unsweetened cocoa powder; 84 g/cup
+chocolate chip,0.719,170.1,baking_add_ins,king_arthur,Semisweet chocolate chips; 170 g/cup
+chocolate,0.719,170.1,baking_add_ins,king_arthur,Chopped chocolate; 170 g/cup
+bittersweet chocolate,0.719,170.1,baking_add_ins,king_arthur,Chopped bittersweet chocolate; 170 g/cup
+semisweet chocolate,0.719,170.1,baking_add_ins,king_arthur,Chopped semisweet chocolate; 170 g/cup
+baking chocolate,0.719,170.1,baking_add_ins,king_arthur,Chopped baking chocolate; 170 g/cup
+candy melts,0.719,170.1,baking_add_ins,derived,Compound melting wafers; 170 g/cup
+candy sprinkle,0.676,159.9,baking_add_ins,derived,Sugar sprinkles/jimmies; 160 g/cup
+coconut,0.359,84.9,baking_add_ins,king_arthur,Shredded or flaked coconut; 85 g/cup
+shredded coconut,0.359,84.9,baking_add_ins,king_arthur,Shredded coconut; 85 g/cup
+coconut flake,0.359,84.9,baking_add_ins,king_arthur,Flaked coconut; 85 g/cup
+sweetened flaked coconut,0.359,84.9,baking_add_ins,king_arthur,Sweetened flaked coconut; 85 g/cup
+raisin,0.630,149.1,baking_add_ins,king_arthur,Loose raisins; 149 g/cup
+candied fruit,0.719,170.1,baking_add_ins,king_arthur,Diced candied fruit; 170 g/cup
+goji berry,0.507,120.0,baking_add_ins,derived,Dried goji berries; 120 g/cup
+rolled oat,0.376,89.0,grains_and_legumes,king_arthur,Old-fashioned rolled oats; 89 g/cup
+quick-cooking oat,0.376,89.0,grains_and_legumes,king_arthur,Quick-cooking oats; 89 g/cup
+oatmeal,0.376,89.0,grains_and_legumes,king_arthur,Dry rolled oats; 89 g/cup
+rice,0.837,198.0,grains_and_legumes,king_arthur,Uncooked white rice; 198 g/cup
+jasmine rice,0.837,198.0,grains_and_legumes,king_arthur,Uncooked long-grain white rice; 198 g/cup
+brown rice,0.803,190.0,grains_and_legumes,fao_infoods,Uncooked brown rice; 190 g/cup (0.80 g/ml)
+wild rice,0.676,159.9,grains_and_legumes,usda_fdc,Uncooked wild rice; 160 g/cup
+white rice,0.668,158.0,grains_and_legumes,usda_fdc,Cooked white rice; 158 g/cup
+cooked white rice,0.668,158.0,grains_and_legumes,usda_fdc,Cooked white rice; 158 g/cup
+red lentil,0.812,192.1,grains_and_legumes,fao_infoods,Dry red lentils; 192 g/cup (0.81 g/ml)
+pearl couscous,0.731,172.9,grains_and_legumes,usda_fdc,Dry Israeli/pearl couscous; 173 g/cup
+orzo,0.845,199.9,grains_and_legumes,derived,Dry orzo pasta; 200 g/cup
+popcorn,0.900,212.9,grains_and_legumes,usda_fdc,Unpopped popcorn kernels; 213 g/cup
+pea,0.613,145.0,grains_and_legumes,usda_fdc,Frozen green peas; 145 g/cup
+walnut,0.478,113.1,nuts_and_seeds,king_arthur,Chopped walnuts; 113 g/cup
+pecan,0.478,113.1,nuts_and_seeds,king_arthur,Chopped pecans; 113 g/cup
+almond,0.600,142.0,nuts_and_seeds,king_arthur,Whole almonds; 142 g/cup
+cashew,0.549,129.9,nuts_and_seeds,usda_fdc,Whole cashews; 130 g/cup
+peanut,0.617,146.0,nuts_and_seeds,usda_fdc,Whole peanuts; 146 g/cup
+roasted peanut,0.617,146.0,nuts_and_seeds,usda_fdc,Roasted peanuts; 146 g/cup
+pistachio,0.520,123.0,nuts_and_seeds,usda_fdc,Shelled pistachios; 123 g/cup
+pine nut,0.571,135.1,nuts_and_seeds,usda_fdc,Shelled pine nuts; 135 g/cup
+macadamia,0.566,133.9,nuts_and_seeds,usda_fdc,Whole macadamia nuts; 134 g/cup
+nuts,0.507,120.0,nuts_and_seeds,derived,Chopped mixed nuts average; 120 g/cup
+sesame seed,0.600,142.0,nuts_and_seeds,king_arthur,Whole sesame seeds; 142 g/cup
+peanut butter,1.141,269.9,nuts_and_seeds,king_arthur,Smooth or chunky peanut butter; 270 g/cup
+baking powder,0.900,212.9,leaveners_and_salts,king_arthur,Double-acting baking powder; 4.4 g/tsp
+baking soda,0.933,220.7,leaveners_and_salts,usda_fdc,Baking soda; 4.6 g/tsp
+cream of tartar,0.609,144.1,leaveners_and_salts,usda_fdc,Cream of tartar; 3.0 g/tsp
+salt,1.217,287.9,leaveners_and_salts,king_arthur,Fine table salt; 6.0 g/tsp (FAO/INFOODS 1.22 g/ml)
+fine salt,1.217,287.9,leaveners_and_salts,king_arthur,Fine table salt; 6.0 g/tsp
+pickling salt,1.217,287.9,leaveners_and_salts,usda_fdc,Fine canning/pickling salt; 6.0 g/tsp
+kosher salt,0.609,144.1,leaveners_and_salts,king_arthur,Diamond Crystal kosher salt; 3.0 g/tsp
+coarse salt,0.950,224.8,leaveners_and_salts,derived,Coarse sea or Morton kosher salt; 4.7 g/tsp
+flaky salt,0.507,120.0,leaveners_and_salts,derived,Maldon-style flaky sea salt; 2.5 g/tsp
+black salt,1.150,272.1,leaveners_and_salts,derived,Kala namak ground black salt; 5.7 g/tsp
+msg,0.812,192.1,leaveners_and_salts,derived,Monosodium glutamate crystals; 4.0 g/tsp
+yeast,0.629,148.8,leaveners_and_salts,king_arthur,Active dry or instant yeast; 3.1 g/tsp
+instant yeast,0.629,148.8,leaveners_and_salts,king_arthur,Instant yeast; 3.1 g/tsp
+brewer's yeast,0.541,128.0,leaveners_and_salts,derived,Powdered brewer's yeast; 8.0 g/tbsp
+nutritional yeast,0.254,60.1,leaveners_and_salts,king_arthur,Nutritional yeast flakes; 60 g/cup
+gelatin,0.609,144.1,leaveners_and_salts,usda_fdc,Unflavored powdered gelatin; 3.0 g/tsp
+xanthan gum,0.507,120.0,leaveners_and_salts,derived,Powdered xanthan gum; 2.5 g/tsp
+methylcellulose,0.507,120.0,leaveners_and_salts,derived,Powdered methylcellulose; 2.5 g/tsp
+soy lecithin,0.676,159.9,leaveners_and_salts,derived,Soy lecithin granules/powder; 10 g/tbsp
+black pepper,0.467,110.5,spices_and_herbs,usda_fdc,Ground black pepper; 2.3 g/tsp
+white pepper,0.487,115.2,spices_and_herbs,usda_fdc,Ground white pepper; 2.4 g/tsp
+cinnamon,0.527,124.7,spices_and_herbs,usda_fdc,Ground cinnamon; 2.6 g/tsp
+nutmeg,0.446,105.5,spices_and_herbs,usda_fdc,Ground nutmeg; 2.2 g/tsp
+allspice,0.385,91.1,spices_and_herbs,usda_fdc,Ground allspice; 1.9 g/tsp
+ginger powder,0.365,86.4,spices_and_herbs,usda_fdc,Ground ginger; 1.8 g/tsp
+garlic powder,0.629,148.8,spices_and_herbs,usda_fdc,Garlic powder; 3.1 g/tsp
+onion powder,0.487,115.2,spices_and_herbs,usda_fdc,Onion powder; 2.4 g/tsp
+paprika,0.467,110.5,spices_and_herbs,usda_fdc,Paprika; 2.3 g/tsp
+chili powder,0.548,129.7,spices_and_herbs,usda_fdc,Chili powder blend; 2.7 g/tsp
+cayenne pepper,0.365,86.4,spices_and_herbs,usda_fdc,Ground cayenne pepper; 1.8 g/tsp
+ground cumin,0.426,100.8,spices_and_herbs,usda_fdc,Ground cumin; 2.1 g/tsp
+clove,0.426,100.8,spices_and_herbs,usda_fdc,Ground cloves; 2.1 g/tsp
+ground clove,0.426,100.8,spices_and_herbs,usda_fdc,Ground cloves; 2.1 g/tsp
+black cardamom,0.406,96.1,spices_and_herbs,usda_fdc,Ground cardamom; 2.0 g/tsp
+aniseed,0.453,107.2,spices_and_herbs,usda_fdc,Whole anise seed; 6.7 g/tbsp
+mustard seed,0.757,179.1,spices_and_herbs,usda_fdc,Whole mustard seed; 11.2 g/tbsp
+turmeric,0.609,144.1,spices_and_herbs,usda_fdc,Ground turmeric; 3.0 g/tsp
+curry powder,0.406,96.1,spices_and_herbs,usda_fdc,Curry powder; 2.0 g/tsp
+mustard powder,0.406,96.1,spices_and_herbs,usda_fdc,Ground mustard seed; 2.0 g/tsp
+mushroom powder,0.450,106.5,spices_and_herbs,derived,Dried ground mushroom powder; 2.2 g/tsp
+matcha powder,0.406,96.1,spices_and_herbs,derived,Sifted matcha green tea powder; 2.0 g/tsp
+red pepper flakes,0.365,86.4,spices_and_herbs,usda_fdc,Crushed red pepper flakes; 1.8 g/tsp
+chili flake,0.365,86.4,spices_and_herbs,usda_fdc,Crushed red pepper flakes; 1.8 g/tsp
+dried oregano,0.203,48.0,spices_and_herbs,usda_fdc,Dried oregano leaves; 1.0 g/tsp
+dried thyme,0.284,67.2,spices_and_herbs,usda_fdc,Dried thyme leaves; 1.4 g/tsp
+dried rosemary,0.243,57.5,spices_and_herbs,usda_fdc,Dried rosemary leaves; 1.2 g/tsp
+italian seasoning,0.243,57.5,spices_and_herbs,derived,Dried Italian herb blend; 1.2 g/tsp
+taco seasoning,0.548,129.7,spices_and_herbs,derived,Chili-cumin spice blend; 2.7 g/tsp
+cajun seasoning,0.548,129.7,spices_and_herbs,derived,Paprika-garlic spice blend; 2.7 g/tsp
+tomato paste,1.107,261.9,pastes_and_condiments,usda_fdc,Canned tomato paste; 262 g/cup (16.4 g/tbsp)
+dijon mustard,1.014,239.9,pastes_and_condiments,usda_fdc,Prepared Dijon mustard; 15 g/tbsp
+gochujang,1.217,287.9,pastes_and_condiments,derived,Korean fermented chili paste; 18 g/tbsp
+fermented soybean and chili paste,1.150,272.1,pastes_and_condiments,derived,Ssamjang fermented soybean-chili paste; 17 g/tbsp
+red miso,1.150,272.1,pastes_and_condiments,usda_fdc,Miso paste; 17 g/tbsp
+white miso,1.150,272.1,pastes_and_condiments,usda_fdc,Miso paste; 17 g/tbsp
+yellow miso,1.150,272.1,pastes_and_condiments,usda_fdc,Miso paste; 17 g/tbsp
+thai red curry paste,1.082,256.0,pastes_and_condiments,derived,Thai red curry paste; 16 g/tbsp
+chili paste,1.082,256.0,pastes_and_condiments,derived,Ground chili paste; 16 g/tbsp
+hoisin sauce,1.082,256.0,pastes_and_condiments,usda_fdc,Thick hoisin sauce; 16 g/tbsp
+vanilla bean paste,1.353,320.1,pastes_and_condiments,derived,Thick vanilla bean syrup paste; 20 g/tbsp
+applesauce,1.031,243.9,pastes_and_condiments,fao_infoods,Unsweetened applesauce; 244 g/cup (1.03 g/ml)
+preserves,1.353,320.1,pastes_and_condiments,usda_fdc,Fruit jams and preserves; 320 g/cup

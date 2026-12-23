@@ -1,0 +1,90 @@
+name: Build density-patched Mealie image
+
+on:
+  workflow_dispatch:
+    inputs:
+      mealie_version:
+        description: Upstream Mealie git tag and base image version
+        required: true
+        default: v3.32.0
+        type: string
+  push:
+    branches:
+      - main
+    paths:
+      - density-conversion.patch
+      - Dockerfile.density
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    env:
+      MEALIE_VERSION: ${{ inputs.mealie_version || 'v3.32.0' }}
+      NUXT_TELEMETRY_DISABLED: "1"
+
+    steps:
+      - name: Checkout patch repository
+        uses: actions/checkout@v4
+
+      - name: Resolve image tag
+        id: meta
+        run: |
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          echo "image_tag=ghcr.io/${OWNER}/mealie:${MEALIE_VERSION}-density" >> "$GITHUB_OUTPUT"
+
+      - name: Shallow-clone upstream Mealie at ${{ env.MEALIE_VERSION }}
+        run: |
+          git clone --depth 1 --branch "${MEALIE_VERSION}" \
+            https://github.com/mealie-recipes/mealie.git .work/mealie
+
+      - name: Apply density conversion patch
+        run: |
+          git -C .work/mealie apply "${GITHUB_WORKSPACE}/density-conversion.patch"
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: .work/mealie/frontend/package.json
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: .work/mealie/frontend/pnpm-lock.yaml
+
+      - name: Install frontend dependencies
+        working-directory: .work/mealie/frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Run unit conversion and recipe page tests
+        working-directory: .work/mealie/frontend
+        run: |
+          pnpm test:ci \
+            app/composables/recipes/__tests__/use-unit-conversion.test.ts \
+            app/components/Domain/Recipe/RecipePage/RecipePage.test.ts
+
+      - name: Generate Nuxt SPA bundle
+        working-directory: .work/mealie/frontend
+        run: pnpm generate
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v6
+        with:
+          context: .work/mealie
+          file: Dockerfile.density
+          push: true
+          tags: ${{ steps.meta.outputs.image_tag }}
+          build-args: |
+            MEALIE_VERSION=${{ env.MEALIE_VERSION }}

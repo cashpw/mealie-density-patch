@@ -1,0 +1,159 @@
+diff --git a/frontend/app/composables/recipes/__tests__/use-unit-conversion.test.ts b/frontend/app/composables/recipes/__tests__/use-unit-conversion.test.ts
+index bd8a2ae..02b1597 100644
+--- a/frontend/app/composables/recipes/__tests__/use-unit-conversion.test.ts
++++ b/frontend/app/composables/recipes/__tests__/use-unit-conversion.test.ts
+@@ -257,4 +257,83 @@ describe("convertIngredient", () => {
+     expect(converted.food).toBe(input.food);
+     expect(converted).not.toBe(input);
+   });
++
++  describe("density-aware cross-dimension conversion", () => {
++    const withDensity = (
++      base: RecipeIngredient,
++      density: unknown,
++      foodName = "all purpose flour",
++    ): RecipeIngredient => ({
++      ...base,
++      food: {
++        id: "1",
++        name: foodName,
++        extras: { density_g_per_ml: density },
++      },
++    });
++
++    const cups = (quantity: number) =>
++      ingredient(quantity, { name: "cup", standardUnit: "cup", standardQuantity: 1 });
++
++    const teaspoons = (quantity: number) =>
++      ingredient(quantity, { name: "teaspoon", standardUnit: "fluid_ounce", standardQuantity: 1 / 6 });
++
++    test("converts 1/4 cup all purpose flour to 30 g in metric at 1x and 90 g at 3x", () => {
++      const flour = withDensity(cups(0.25), "0.507");
++
++      const at1x = convertIngredient(flour, "metric", 1);
++      expect(at1x.unit?.name).toBe("gram");
++      expect(at1x.quantity).toBeCloseTo(30, 6);
++
++      const at3x = convertIngredient(flour, "metric", 3);
++      expect(at3x.unit?.name).toBe("gram");
++      expect((at3x.quantity as number) * 3).toBeCloseTo(90, 6);
++    });
++
++    test("converts 30 g all purpose flour to 1/4 cup in US imperial at 1x", () => {
++      const flour = withDensity(grams(30), "0.507");
++
++      const converted = convertIngredient(flour, "us", 1);
++      expect(converted.unit?.name).toBe("cup");
++      expect(converted.quantity).toBeCloseTo(0.25, 6);
++    });
++
++    test("keeps small spoon measures (< 30 ml) in original unit at 1x and converts to grams when scaled", () => {
++      const bakingPowder = withDensity(teaspoons(1), "0.9", "baking powder");
++
++      // 1 tsp is ~4.93 ml (< 30 ml), so it stays untouched at 1x
++      expect(convertIngredient(bakingPowder, "metric", 1)).toBe(bakingPowder);
++
++      // Scaled to 7x (~34.5 ml >= 30 ml), it converts to metric grams (~31 g)
++      const bulk = convertIngredient(bakingPowder, "metric", 7);
++      expect(bulk.unit?.name).toBe("gram");
++      expect((bulk.quantity as number) * 7).toBeCloseTo(31, 6);
++    });
++
++    test("keeps liquids without a density key in millilitres in metric", () => {
++      const milk: RecipeIngredient = {
++        ...cups(1),
++        food: { id: "2", name: "whole milk" },
++      };
++
++      const converted = convertIngredient(milk, "metric", 1);
++      expect(converted.unit?.name).toBe("milliliter");
++      expect(converted.quantity).toBeCloseTo(240, 6);
++    });
++
++    test.each([
++      ["empty string", ""],
++      ["non-numeric string", "abc"],
++      ["zero", "0"],
++      ["negative", "-0.5"],
++      ["Infinity", "Infinity"],
++      ["null", null],
++    ])("falls back to stock same-dimension conversion on invalid density (%s)", (_label, invalidDensity) => {
++      const flour = withDensity(cups(0.25), invalidDensity);
++
++      const converted = convertIngredient(flour, "metric", 1);
++      expect(converted.unit?.name).toBe("milliliter");
++      expect(converted.quantity).toBeCloseTo(60, 6);
++    });
++  });
+ });
+diff --git a/frontend/app/composables/recipes/use-unit-conversion.ts b/frontend/app/composables/recipes/use-unit-conversion.ts
+index 08f2dc8..285e9b7 100644
+--- a/frontend/app/composables/recipes/use-unit-conversion.ts
++++ b/frontend/app/composables/recipes/use-unit-conversion.ts
+@@ -1,12 +1,35 @@
+-import { CUSTOMARY_SYSTEMS, STANDARDIZED_UNITS, UNIT_SYSTEMS, type StandardizedUnit, type UnitRung, type UnitSystem } from "./unit-systems";
++import { CUSTOMARY_SYSTEMS, STANDARDIZED_UNITS, UNIT_SYSTEMS, type StandardizedUnit, type UnitDimension, type UnitRung, type UnitSystem } from "./unit-systems";
+ import type { IngredientUnitCreate, RecipeIngredient } from "~/lib/api/types/recipe";
+ 
++const DENSITY_EXTRA_KEY = "density_g_per_ml";
++
++/**
++ * Minimum scaled volume (ml) before a density-tagged volume ingredient converts to metric mass.
++ * Small spoon measures (< 30 ml, ~2 tbsp) stay in their authored tsp/tbsp at 1x and convert to
++ * grams once scaled up for batch cooking.
++ */
++const METRIC_MASS_MIN_VOLUME_ML = 30;
++
+ interface ConvertibleIngredient {
+   quantity: number;
+   standardQuantity: number;
+   standard: StandardizedUnit;
+ }
+ 
++function resolveDensity(ingredient: RecipeIngredient): number | null {
++  const raw = ingredient.food?.extras?.[DENSITY_EXTRA_KEY];
++  if (typeof raw !== "number" && typeof raw !== "string") {
++    return null;
++  }
++
++  const parsed = typeof raw === "number" ? raw : Number(raw.trim());
++  if (!Number.isFinite(parsed) || parsed <= 0) {
++    return null;
++  }
++
++  return parsed;
++}
++
+ /**
+  * How far a rounded quantity may sit from the true one, as a share of it: 0.025 is 2.5% out.
+  *
+@@ -197,8 +220,27 @@ export function useUnitConversion() {
+     }
+ 
+     const magnitude = quantity * standardQuantity * standard.base;
+-    const rungs = UNIT_SYSTEMS[system][standard.dimension];
+-    const { rung, quantity: displayed } = roundToRung(rungs, magnitude * scale);
++    const density = resolveDensity(ingredient);
++
++    let targetDimension: UnitDimension = standard.dimension;
++    let targetMagnitude = magnitude;
++
++    if (density !== null) {
++      if (system === "metric" && standard.dimension === "volume") {
++        if (magnitude * scale < METRIC_MASS_MIN_VOLUME_ML) {
++          return ingredient;
++        }
++        targetDimension = "mass";
++        targetMagnitude = magnitude * density;
++      }
++      else if (system === "us" && standard.dimension === "mass") {
++        targetDimension = "volume";
++        targetMagnitude = magnitude / density;
++      }
++    }
++
++    const rungs = UNIT_SYSTEMS[system][targetDimension];
++    const { rung, quantity: displayed } = roundToRung(rungs, targetMagnitude * scale);
+ 
+     return {
+       ...ingredient,
