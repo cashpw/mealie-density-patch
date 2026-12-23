@@ -14,6 +14,7 @@ on:
     paths:
       - density-conversion.patch
       - Dockerfile.density
+      - .github/workflows/build.yml
 
 permissions:
   contents: read
@@ -50,16 +51,20 @@ jobs:
         with:
           package_json_file: .work/mealie/frontend/package.json
 
-      - name: Setup Node.js 22
+      - name: Setup Node.js 24
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: pnpm
           cache-dependency-path: .work/mealie/frontend/pnpm-lock.yaml
 
       - name: Install frontend dependencies
         working-directory: .work/mealie/frontend
         run: pnpm install --frozen-lockfile
+
+      - name: Prepare Nuxt
+        working-directory: .work/mealie/frontend
+        run: pnpm nuxt prepare
 
       - name: Run unit conversion and recipe page tests
         working-directory: .work/mealie/frontend

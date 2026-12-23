@@ -66,6 +66,7 @@ echo "==> Installing frontend dependencies and running unit tests"
 (
   cd "${WORK_DIR}/frontend"
   pnpm install --frozen-lockfile
+  pnpm nuxt prepare
   pnpm test:ci \
     app/composables/recipes/__tests__/use-unit-conversion.test.ts \
     app/components/Domain/Recipe/RecipePage/RecipePage.test.ts
