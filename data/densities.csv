@@ -75,7 +75,6 @@ jasmine rice,0.837,198.0,grains_and_legumes,king_arthur,Uncooked long-grain whit
 brown rice,0.803,190.0,grains_and_legumes,fao_infoods,Uncooked brown rice; 190 g/cup (0.80 g/ml)
 wild rice,0.676,159.9,grains_and_legumes,usda_fdc,Uncooked wild rice; 160 g/cup
 white rice,0.668,158.0,grains_and_legumes,usda_fdc,Cooked white rice; 158 g/cup
-cooked white rice,0.668,158.0,grains_and_legumes,usda_fdc,Cooked white rice; 158 g/cup
 red lentil,0.812,192.1,grains_and_legumes,fao_infoods,Dry red lentils; 192 g/cup (0.81 g/ml)
 pearl couscous,0.731,172.9,grains_and_legumes,usda_fdc,Dry Israeli/pearl couscous; 173 g/cup
 orzo,0.845,199.9,grains_and_legumes,derived,Dry orzo pasta; 200 g/cup
@@ -86,7 +85,6 @@ pecan,0.478,113.1,nuts_and_seeds,king_arthur,Chopped pecans; 113 g/cup
 almond,0.600,142.0,nuts_and_seeds,king_arthur,Whole almonds; 142 g/cup
 cashew,0.549,129.9,nuts_and_seeds,usda_fdc,Whole cashews; 130 g/cup
 peanut,0.617,146.0,nuts_and_seeds,usda_fdc,Whole peanuts; 146 g/cup
-roasted peanut,0.617,146.0,nuts_and_seeds,usda_fdc,Roasted peanuts; 146 g/cup
 pistachio,0.520,123.0,nuts_and_seeds,usda_fdc,Shelled pistachios; 123 g/cup
 pine nut,0.571,135.1,nuts_and_seeds,usda_fdc,Shelled pine nuts; 135 g/cup
 macadamia,0.566,133.9,nuts_and_seeds,usda_fdc,Whole macadamia nuts; 134 g/cup
@@ -125,7 +123,6 @@ chili powder,0.548,129.7,spices_and_herbs,usda_fdc,Chili powder blend; 2.7 g/tsp
 cayenne pepper,0.365,86.4,spices_and_herbs,usda_fdc,Ground cayenne pepper; 1.8 g/tsp
 ground cumin,0.426,100.8,spices_and_herbs,usda_fdc,Ground cumin; 2.1 g/tsp
 clove,0.426,100.8,spices_and_herbs,usda_fdc,Ground cloves; 2.1 g/tsp
-ground clove,0.426,100.8,spices_and_herbs,usda_fdc,Ground cloves; 2.1 g/tsp
 black cardamom,0.406,96.1,spices_and_herbs,usda_fdc,Ground cardamom; 2.0 g/tsp
 aniseed,0.453,107.2,spices_and_herbs,usda_fdc,Whole anise seed; 6.7 g/tbsp
 mustard seed,0.757,179.1,spices_and_herbs,usda_fdc,Whole mustard seed; 11.2 g/tbsp
@@ -135,7 +132,6 @@ mustard powder,0.406,96.1,spices_and_herbs,usda_fdc,Ground mustard seed; 2.0 g/t
 mushroom powder,0.450,106.5,spices_and_herbs,derived,Dried ground mushroom powder; 2.2 g/tsp
 matcha powder,0.406,96.1,spices_and_herbs,derived,Sifted matcha green tea powder; 2.0 g/tsp
 red pepper flakes,0.365,86.4,spices_and_herbs,usda_fdc,Crushed red pepper flakes; 1.8 g/tsp
-chili flake,0.365,86.4,spices_and_herbs,usda_fdc,Crushed red pepper flakes; 1.8 g/tsp
 dried oregano,0.203,48.0,spices_and_herbs,usda_fdc,Dried oregano leaves; 1.0 g/tsp
 dried thyme,0.284,67.2,spices_and_herbs,usda_fdc,Dried thyme leaves; 1.4 g/tsp
 dried rosemary,0.243,57.5,spices_and_herbs,usda_fdc,Dried rosemary leaves; 1.2 g/tsp
@@ -301,3 +297,185 @@ pumpkin pie spice,0.345,81.6,spices_and_herbs,usda_fdc,Ground pumpkin pie spice;
 smoked paprika,0.467,110.5,spices_and_herbs,usda_fdc,Ground smoked paprika; 2.3 g/tsp
 sumac,0.446,105.5,spices_and_herbs,derived,Ground sumac berry; 2.2 g/tsp
 za'atar,0.406,96.1,spices_and_herbs,derived,Thyme-sesame-sumac spice blend; 2.0 g/tsp
+sharp cheddar,0.478,113.1,cheeses,king_arthur,Shredded sharp cheddar cheese; 113 g/cup
+sharp cheddar cheese,0.478,113.1,cheeses,king_arthur,Shredded sharp cheddar cheese; 113 g/cup
+mild cheddar cheese,0.478,113.1,cheeses,king_arthur,Shredded mild cheddar cheese; 113 g/cup
+pepper jack,0.478,113.1,cheeses,king_arthur,Shredded pepper jack cheese; 113 g/cup
+cheddar-jack cheese,0.478,113.1,cheeses,king_arthur,Shredded cheddar-jack cheese; 113 g/cup
+colby-jack cheese,0.478,113.1,cheeses,king_arthur,Shredded colby-jack cheese; 113 g/cup
+mexican cheese blend,0.478,113.1,cheeses,king_arthur,Shredded Mexican cheese blend; 113 g/cup
+italian cheese blend,0.478,113.1,cheeses,king_arthur,Shredded Italian cheese blend; 113 g/cup
+american cheese,0.478,113.1,cheeses,king_arthur,Shredded/diced American cheese; 113 g/cup
+sweetened condensed milk,1.293,305.9,dairy_and_fats,fao_infoods,Sweetened condensed milk; 306 g/cup (1.29 g/ml)
+chunky peanut butter,1.141,269.9,nuts_and_seeds,king_arthur,Chunky peanut butter; 270 g/cup
+nutella,1.251,296.0,pastes_and_condiments,king_arthur,Chocolate hazelnut spread; 296 g/cup
+cookie butter,1.150,272.1,pastes_and_condiments,derived,Speculoos cookie butter spread; 272 g/cup
+apricot jam,1.353,320.1,pastes_and_condiments,king_arthur,Apricot jam; 320 g/cup
+strawberry jam,1.353,320.1,pastes_and_condiments,king_arthur,Strawberry jam; 320 g/cup
+raspberry jam,1.353,320.1,pastes_and_condiments,king_arthur,Raspberry jam; 320 g/cup
+fig jam,1.353,320.1,pastes_and_condiments,king_arthur,Fig jam; 320 g/cup
+blueberry jam,1.353,320.1,pastes_and_condiments,king_arthur,Blueberry jam; 320 g/cup
+cherry jam,1.353,320.1,pastes_and_condiments,king_arthur,Cherry jam; 320 g/cup
+grape jelly,1.268,300.0,pastes_and_condiments,usda_fdc,Grape jelly; 300 g/cup
+peach preserve,1.353,320.1,pastes_and_condiments,usda_fdc,Peach preserves; 320 g/cup
+orange marmalade,1.353,320.1,pastes_and_condiments,usda_fdc,Orange marmalade; 320 g/cup
+kala namak salt,1.150,272.1,leaveners_and_salts,derived,Kala namak ground black salt; 5.7 g/tsp
+ssamjang,1.150,272.1,pastes_and_condiments,derived,Korean fermented soybean-chili paste; 17 g/tbsp
+gluten-free flour,0.507,120.0,flours_and_starches,king_arthur,Measure-for-measure gluten-free flour; 120 g/cup
+gluten-free self-raising flour,0.507,120.0,flours_and_starches,derived,Gluten-free self-rising flour blend; 120 g/cup
+blackstrap molass,1.437,340.0,sugars_and_syrups,king_arthur,Blackstrap molasses (Mealie singularized name); 340 g/cup
+pomegranate molass,1.400,331.2,sugars_and_syrups,derived,Thick pomegranate molasses (Mealie singularized name); 331 g/cup
+couscou,0.731,172.9,grains_and_legumes,usda_fdc,Dry couscous (Mealie singularized name); 173 g/cup
+hummu,1.040,246.1,pastes_and_condiments,usda_fdc,Prepared hummus (Mealie singularized name); 246 g/cup
+roasted red pepper hummu,1.040,246.1,pastes_and_condiments,usda_fdc,Roasted red pepper hummus (Mealie singularized name); 246 g/cup
+fines herbe,0.203,48.0,spices_and_herbs,derived,Dried fines herbes blend (Mealie singularized name); 1.0 g/tsp
+dark cocoa,0.355,84.0,baking_add_ins,king_arthur,Dutch-process dark cocoa powder; 84 g/cup
+white baking chocolate,0.719,170.1,baking_add_ins,king_arthur,Chopped white baking chocolate; 170 g/cup
+crystallized ginger,0.812,192.1,baking_add_ins,king_arthur,Chopped crystallized ginger; 192 g/cup
+bar sugar,0.803,190.0,sugars_and_syrups,king_arthur,Superfine/caster bar sugar; 190 g/cup
+virgin coconut oil,0.921,217.9,dairy_and_fats,usda_fdc,Solid virgin coconut oil; 218 g/cup
+brown long grain rice,0.803,190.0,grains_and_legumes,fao_infoods,Uncooked brown long-grain rice; 190 g/cup (0.80 g/ml)
+yellow lentil,0.812,192.1,grains_and_legumes,usda_fdc,Dry yellow lentils; 192 g/cup
+dried parsley flake,0.101,23.9,spices_and_herbs,usda_fdc,Dried parsley flakes; 0.5 g/tsp
+cracked pepper,0.467,110.5,spices_and_herbs,usda_fdc,Coarsely cracked black pepper; 2.3 g/tsp
+coconut oil,0.921,217.9,dairy_and_fats,usda_fdc,Solid coconut oil; 218 g/cup
+coconut cream,1.014,239.9,dairy_and_fats,usda_fdc,Canned thick coconut cream; 240 g/cup
+cream of coconut,1.251,296.0,dairy_and_fats,usda_fdc,Sweetened cream of coconut; 296 g/cup
+coconut butter,0.947,224.0,dairy_and_fats,derived,Pureed coconut butter / manna; 224 g/cup
+duck fat,0.866,204.9,dairy_and_fats,usda_fdc,Rendered duck fat; 205 g/cup
+tallow,0.866,204.9,dairy_and_fats,usda_fdc,Rendered beef tallow; 205 g/cup
+schmaltz,0.866,204.9,dairy_and_fats,usda_fdc,Rendered chicken fat / schmaltz; 205 g/cup
+bacon grease,0.866,204.9,dairy_and_fats,usda_fdc,Rendered bacon fat/grease; 205 g/cup
+cacao butter,0.921,217.9,dairy_and_fats,usda_fdc,Solid cacao/cocoa butter; 218 g/cup
+vegan butter,0.959,226.9,dairy_and_fats,derived,Plant-based stick butter; 227 g/cup
+vegan mayonnaise,0.955,225.9,pastes_and_condiments,derived,Plant-based mayonnaise; 226 g/cup
+vegan cream cheese,0.960,227.1,dairy_and_fats,derived,Plant-based cream cheese; 227 g/cup
+vegan sour cream,0.960,227.1,dairy_and_fats,derived,Plant-based sour cream; 227 g/cup
+vegan mozzarella,0.478,113.1,cheeses,derived,Shredded plant-based mozzarella; 113 g/cup
+coconut yogurt,0.960,227.1,dairy_and_fats,derived,Plant-based coconut yogurt; 227 g/cup
+mustard,1.052,248.9,pastes_and_condiments,usda_fdc,Prepared yellow mustard; 249 g/cup
+wholegrain mustard,1.014,239.9,pastes_and_condiments,usda_fdc,Prepared whole-grain mustard; 15 g/tbsp
+brown mustard,1.014,239.9,pastes_and_condiments,usda_fdc,Spicy brown mustard; 15 g/tbsp
+honey mustard,1.057,250.1,pastes_and_condiments,usda_fdc,Prepared honey mustard; 250 g/cup
+sambal oelek,1.082,256.0,pastes_and_condiments,derived,Indonesian ground chili paste; 16 g/tbsp
+doubanjiang,1.150,272.1,pastes_and_condiments,derived,Fermented broad bean chili paste; 17 g/tbsp
+doenjang,1.150,272.1,pastes_and_condiments,derived,Korean fermented soybean paste; 17 g/tbsp
+tamarind paste,1.217,287.9,pastes_and_condiments,derived,Thick tamarind concentrate/paste; 18 g/tbsp
+chili crisp,1.014,239.9,pastes_and_condiments,derived,Crispy chili oil condiment; 15 g/tbsp
+salsa,1.099,260.0,pastes_and_condiments,usda_fdc,Prepared tomato salsa; 260 g/cup
+tomato salsa,1.099,260.0,pastes_and_condiments,usda_fdc,Prepared tomato salsa; 260 g/cup
+salsa verde,1.099,260.0,pastes_and_condiments,usda_fdc,Tomatillo salsa verde; 260 g/cup
+pico de gallo,0.955,225.9,pastes_and_condiments,derived,Chunky fresh pico de gallo salsa; 226 g/cup
+guacamole,0.972,230.0,pastes_and_condiments,usda_fdc,Prepared guacamole; 230 g/cup
+tzatziki,1.014,239.9,pastes_and_condiments,derived,Yogurt-cucumber tzatziki dip; 240 g/cup
+tapenade,1.014,239.9,pastes_and_condiments,derived,Olive tapenade spread; 15 g/tbsp
+aioli sauce,0.955,225.9,pastes_and_condiments,derived,Garlic aioli emulsion; 226 g/cup
+japanese mayonnaise,0.955,225.9,pastes_and_condiments,derived,Kewpie-style Japanese mayonnaise; 226 g/cup
+anchovy paste,1.217,287.9,pastes_and_condiments,derived,Concentrated anchovy paste; 18 g/tbsp
+ginger-garlic paste,1.014,239.9,pastes_and_condiments,derived,Ground ginger-garlic paste; 15 g/tbsp
+prepared horseradish,1.014,239.9,pastes_and_condiments,usda_fdc,Prepared grated horseradish; 15 g/tbsp
+wasabi,1.014,239.9,pastes_and_condiments,derived,Prepared wasabi paste; 15 g/tbsp
+mango chutney,1.150,272.1,pastes_and_condiments,derived,Thick mango chutney; 17 g/tbsp
+sun-dried tomato pesto,0.947,224.0,pastes_and_condiments,derived,Sun-dried tomato pesto rosso; 224 g/cup
+better than bouillon,1.217,287.9,pastes_and_condiments,derived,Concentrated bouillon paste; 6.0 g/tsp
+canned black bean,0.727,172.0,grains_and_legumes,usda_fdc,Drained canned black beans; 172 g/cup
+canned chickpea,0.693,164.0,grains_and_legumes,usda_fdc,Drained canned chickpeas/garbanzos; 164 g/cup
+canned kidney bean,0.748,177.0,grains_and_legumes,usda_fdc,Drained canned red kidney beans; 177 g/cup
+canned cannellini bean,0.757,179.1,grains_and_legumes,usda_fdc,Drained canned white/cannellini beans; 179 g/cup
+canned lentil,0.693,164.0,grains_and_legumes,derived,Drained canned lentils; 164 g/cup
+canned bean,0.727,172.0,grains_and_legumes,usda_fdc,Drained canned beans average; 172 g/cup
+baked bean,1.074,254.1,grains_and_legumes,usda_fdc,Canned baked beans in sauce; 254 g/cup
+refried bean,1.006,238.0,grains_and_legumes,usda_fdc,Canned refried beans; 238 g/cup
+canned corn,0.693,164.0,produce_and_prep,usda_fdc,Drained canned corn kernels; 164 g/cup
+creamed corn,1.082,256.0,produce_and_prep,usda_fdc,Canned cream-style corn; 256 g/cup
+canned tomato,1.014,239.9,pastes_and_condiments,usda_fdc,Canned diced tomatoes with liquid; 240 g/cup
+canned whole tomato,1.014,239.9,pastes_and_condiments,usda_fdc,Canned whole peeled tomatoes with liquid; 240 g/cup
+fire-roasted tomato,1.014,239.9,pastes_and_condiments,usda_fdc,Canned fire-roasted diced tomatoes; 240 g/cup
+tomato with green chiles,1.014,239.9,pastes_and_condiments,usda_fdc,Canned diced tomatoes with green chiles; 240 g/cup
+chipotle in adobo,1.014,239.9,pastes_and_condiments,derived,Chopped chipotle peppers in adobo sauce; 15 g/tbsp
+sauerkraut,0.600,142.0,produce_and_prep,usda_fdc,Drained fermented sauerkraut; 142 g/cup
+kimchi,0.634,150.0,produce_and_prep,usda_fdc,Chopped kimchi cabbage; 150 g/cup
+black olive,0.571,135.1,produce_and_prep,usda_fdc,Sliced/pitted black olives; 135 g/cup
+kalamata olive,0.566,133.9,produce_and_prep,usda_fdc,Pitted kalamata olives; 134 g/cup
+green olive,0.566,133.9,produce_and_prep,usda_fdc,Pitted green olives; 134 g/cup
+caper,0.575,136.0,pastes_and_condiments,usda_fdc,Drained brined capers; 8.5 g/tbsp
+sun dried tomato,0.228,53.9,produce_and_prep,usda_fdc,Dry-packed sun-dried tomatoes; 54 g/cup
+sun-dried tomato in oil,0.465,110.0,produce_and_prep,usda_fdc,Drained oil-packed sun-dried tomatoes; 110 g/cup
+roasted red pepper,0.634,150.0,produce_and_prep,derived,Drained chopped jarred roasted red peppers; 150 g/cup
+pickled ginger,0.634,150.0,produce_and_prep,derived,Drained sliced pickled ginger; 150 g/cup
+sweet pickle relish,1.036,245.1,pastes_and_condiments,usda_fdc,Sweet pickle relish; 245 g/cup
+dill pickle relish,1.014,239.9,pastes_and_condiments,derived,Dill pickle relish; 240 g/cup
+cotija,0.423,100.1,cheeses,derived,Grated/crumbled aged cotija cheese; 100 g/cup
+queso fresco,0.516,122.1,cheeses,usda_fdc,Crumbled queso fresco; 122 g/cup
+fresh mozzarella,0.630,149.1,cheeses,derived,Diced/torn fresh mozzarella; 149 g/cup
+manchego,0.478,113.1,cheeses,derived,Shredded manchego cheese; 113 g/cup
+paneer,0.634,150.0,cheeses,derived,Cubed paneer cheese; 150 g/cup
+skyr,1.036,245.1,dairy_and_fats,derived,Icelandic skyr cultured yogurt; 245 g/cup
+lemon curd,1.183,279.9,pastes_and_condiments,derived,Prepared lemon curd; 280 g/cup
+dulce de leche,1.285,304.0,sugars_and_syrups,usda_fdc,Dulce de leche caramel spread; 304 g/cup
+jaggery,0.812,192.1,sugars_and_syrups,derived,Grated/crumbled jaggery palm sugar; 192 g/cup
+piloncillo,0.812,192.1,sugars_and_syrups,derived,Grated piloncillo cane sugar; 192 g/cup
+date sugar,0.676,159.9,sugars_and_syrups,derived,Granulated date sugar; 160 g/cup
+date syrup,1.420,336.0,sugars_and_syrups,derived,Thick date syrup / silan; 336 g/cup
+brown rice syrup,1.353,320.1,sugars_and_syrups,derived,Thick brown rice syrup; 320 g/cup
+hot honey,1.437,340.0,sugars_and_syrups,derived,Chili-infused liquid honey; 340 g/cup
+erythritol,0.812,192.1,sugars_and_syrups,derived,Granulated erythritol sweetener; 192 g/cup
+allulose,0.812,192.1,sugars_and_syrups,derived,Granulated allulose sweetener; 192 g/cup
+stevia,0.406,96.1,sugars_and_syrups,derived,Granulated stevia baking blend; 96 g/cup
+xylitol,0.812,192.1,sugars_and_syrups,derived,Granulated xylitol sweetener; 192 g/cup
+cinnamon sugar,0.845,199.9,sugars_and_syrups,derived,Cinnamon-granulated sugar blend; 200 g/cup
+vanilla sugar,0.845,199.9,sugars_and_syrups,derived,Vanilla-infused granulated sugar; 200 g/cup
+treacle,1.437,340.0,sugars_and_syrups,king_arthur,Black treacle / dark molasses; 340 g/cup
+hot paprika,0.467,110.5,spices_and_herbs,usda_fdc,Ground hot paprika; 2.3 g/tsp
+aleppo pepper,0.406,96.1,spices_and_herbs,derived,Crushed Aleppo pepper flakes; 2.0 g/tsp
+gochugaru,0.406,96.1,spices_and_herbs,derived,Korean coarse red chile flakes; 2.0 g/tsp
+garlic granule,0.629,148.8,spices_and_herbs,usda_fdc,Granulated garlic; 3.1 g/tsp
+onion flake,0.264,62.5,spices_and_herbs,usda_fdc,Dried minced onion flakes; 1.3 g/tsp
+herbe de provence,0.243,57.5,spices_and_herbs,derived,Dried herbes de Provence blend; 1.2 g/tsp
+ras el hanout,0.446,105.5,spices_and_herbs,derived,Ground Moroccan spice blend; 2.2 g/tsp
+fleur de sel,0.609,144.1,leaveners_and_salts,derived,Flaky fleur de sel finishing salt; 3.0 g/tsp
+himalayan salt,1.150,272.1,leaveners_and_salts,derived,Fine pink Himalayan salt; 5.7 g/tsp
+garlic salt,1.150,272.1,leaveners_and_salts,usda_fdc,Garlic salt blend; 5.7 g/tsp
+seasoned salt,1.150,272.1,leaveners_and_salts,derived,Seasoned table salt blend; 5.7 g/tsp
+smoked salt,0.950,224.8,leaveners_and_salts,derived,Coarse smoked sea salt; 4.7 g/tsp
+apple pie spice,0.365,86.4,spices_and_herbs,usda_fdc,Ground apple pie spice blend; 1.8 g/tsp
+creole seasoning,0.548,129.7,spices_and_herbs,derived,Paprika-garlic Creole seasoning; 2.7 g/tsp
+adobo seasoning,0.548,129.7,spices_and_herbs,derived,Garlic-oregano adobo seasoning; 2.7 g/tsp
+bagel seasoning,0.548,129.7,spices_and_herbs,derived,Everything bagel seed-salt blend; 2.7 g/tsp
+fajita seasoning,0.548,129.7,spices_and_herbs,derived,Chili-cumin fajita seasoning; 2.7 g/tsp
+berbere,0.467,110.5,spices_and_herbs,derived,Ethiopian ground berbere spice blend; 2.3 g/tsp
+chaat masala,0.527,124.7,spices_and_herbs,derived,Ground Indian chaat masala blend; 2.6 g/tsp
+desiccated coconut,0.359,84.9,baking_add_ins,king_arthur,Finely shredded desiccated coconut; 85 g/cup
+marzipan,1.226,290.1,baking_add_ins,king_arthur,Almond paste / marzipan; 290 g/cup
+pectin,0.609,144.1,leaveners_and_salts,usda_fdc,Powdered dry fruit pectin; 3.0 g/tsp
+psyllium husk,0.355,84.0,flours_and_starches,derived,Whole psyllium husk; 84 g/cup
+guar gum,0.507,120.0,leaveners_and_salts,derived,Powdered guar gum; 2.5 g/tsp
+potato flake,0.363,85.9,flours_and_starches,king_arthur,Instant dried potato flakes; 86 g/cup
+butterscotch chip,0.719,170.1,baking_add_ins,king_arthur,Butterscotch baking chips; 170 g/cup
+peanut butter chip,0.719,170.1,baking_add_ins,king_arthur,Peanut butter baking chips; 170 g/cup
+candied ginger,0.812,192.1,baking_add_ins,king_arthur,Chopped candied ginger; 192 g/cup
+tapioca pearl,0.642,151.9,baking_add_ins,usda_fdc,Dry small tapioca pearls; 152 g/cup
+meringue powder,0.727,172.0,baking_add_ins,king_arthur,Meringue powder; 172 g/cup
+spelt,0.735,173.9,grains_and_legumes,usda_fdc,Uncooked whole spelt berries; 174 g/cup
+quinoa flour,0.465,110.0,flours_and_starches,king_arthur,Quinoa flour; 110 g/cup
+protein powder,0.423,100.1,flours_and_starches,derived,Whey or plant protein powder; 100 g/cup
+cream of wheat,0.706,167.0,grains_and_legumes,usda_fdc,Dry Cream of Wheat / farina; 167 g/cup
+instant oat,0.376,89.0,grains_and_legumes,king_arthur,Instant/quick-cooking oats; 89 g/cup
+freekeh,0.676,159.9,grains_and_legumes,derived,Uncooked cracked freekeh; 160 g/cup
+wheat berry,0.778,184.1,grains_and_legumes,king_arthur,Uncooked whole wheat berries; 184 g/cup
+black rice,0.782,185.0,grains_and_legumes,derived,Uncooked black/forbidden rice; 185 g/cup
+red quinoa,0.748,177.0,grains_and_legumes,king_arthur,Uncooked red quinoa; 177 g/cup
+puffed rice,0.059,14.0,grains_and_legumes,usda_fdc,Puffed rice cereal; 14 g/cup
+granola cereal,0.478,113.1,grains_and_legumes,king_arthur,Granola cereal; 113 g/cup
+muesli,0.359,84.9,grains_and_legumes,usda_fdc,Dry muesli cereal; 85 g/cup
+edamame,0.655,155.0,grains_and_legumes,usda_fdc,Shelled edamame beans; 155 g/cup
+lima bean,0.761,180.0,grains_and_legumes,usda_fdc,Dry large lima beans; 180 g/cup
+mung bean,0.875,207.0,grains_and_legumes,usda_fdc,Dry whole mung beans; 207 g/cup
+white bean,0.854,202.0,grains_and_legumes,usda_fdc,Dry white beans; 202 g/cup
+yellow split pea,0.833,197.1,grains_and_legumes,usda_fdc,Dry yellow split peas; 197 g/cup
+moong dal,0.845,199.9,grains_and_legumes,derived,Dry split yellow moong dal; 200 g/cup
+urad dal,0.845,199.9,grains_and_legumes,derived,Dry split urad dal; 200 g/cup
+nigella seed,0.549,129.9,nuts_and_seeds,derived,Whole nigella / kalonji seeds; 130 g/cup
+dried blueberry,0.659,155.9,baking_add_ins,king_arthur,Dried blueberries; 156 g/cup
+dried apple,0.363,85.9,baking_add_ins,usda_fdc,Chopped dried apples; 86 g/cup
+frozen mixed vegetables,0.676,159.9,produce_and_prep,usda_fdc,Frozen mixed vegetables; 160 g/cup
