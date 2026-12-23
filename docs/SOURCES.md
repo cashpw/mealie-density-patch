@@ -31,14 +31,15 @@ Using Mealie's exact cup constant keeps round-trip conversions accurate within M
 
 ## Embedded primary references
 
-Open and public-domain primary references live in [sources/README.md](../sources/README.md):
+All three primary references are stored offline under [sources/README.md](../sources/README.md):
 
-- [sources/fao-infoods-density-database-v2-2012.pdf](../sources/fao-infoods-density-database-v2-2012.pdf): Official FAO/INFOODS Density Database v2.0 (2012)
+- [sources/king-arthur-baking-weights.md](../sources/king-arthur-baking-weights.md): Paraphrased factual weight-to-volume table (185 ingredients) compiled from King Arthur Baking's Ingredient Weight Chart
 - [sources/usda-fdc-reference-extract.csv](../sources/usda-fdc-reference-extract.csv): Public-domain (CC0 1.0) USDA FoodData Central SR Legacy reference extract covering 54 core USDA-sourced rows
+- [sources/fao-infoods-density-database-v2-2012.pdf](../sources/fao-infoods-density-database-v2-2012.pdf): Official FAO/INFOODS Density Database v2.0 (2012)
 
 ## Copyright hygiene
 
-Facts and physical measurements (such as the gram weight of a cup of flour or a teaspoon of cinnamon) are non-copyrightable data. Rather than scraping or mirroring King Arthur Baking's copyrighted HTML chart into a public repository, this repository embeds only public-domain USDA and FAO/INFOODS references under [sources/](../sources/README.md) and cites King Arthur Baking (`https://www.kingarthurbaking.com/learn/ingredient-weight-chart`) by URL alongside factual row-level ratios in [data/densities.csv](../data/densities.csv).
+Facts and physical measurements (such as the gram weight of a cup of flour or a teaspoon of cinnamon) are non-copyrightable data. Rather than scraping King Arthur Baking's copyrighted HTML or prose descriptions, [sources/king-arthur-baking-weights.md](../sources/king-arthur-baking-weights.md) paraphrases only the factual measurements into our own Markdown table and cites the live chart (`https://www.kingarthurbaking.com/learn/ingredient-weight-chart`).
 
 ## Core offline anchor table
 
