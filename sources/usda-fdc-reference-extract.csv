@@ -1,0 +1,55 @@
+fdc_id,food_description,measure_label,grams,ml,density_g_per_ml,dataset
+169698,Cornstarch,1 cup,128.0,236.59,0.541,SR Legacy
+169723,"Wheat flour, white, cake, enriched",1 cup,114.0,236.59,0.482,SR Legacy
+170290,"Corn flour, whole-grain, yellow",1 cup,117.0,236.59,0.495,SR Legacy
+170684,Arrowroot flour,1 cup,128.0,236.59,0.541,SR Legacy
+169714,"Rice flour, white, unenriched",1 cup,158.0,236.59,0.668,SR Legacy
+170851,"Cheese, ricotta, whole milk",1 cup,246.0,236.59,1.040,SR Legacy
+172180,"Cheese, cottage, creamed, with fruit",1 cup,226.0,236.59,0.955,SR Legacy
+172175,"Cheese, blue",1 cup crumbled,135.0,236.59,0.571,SR Legacy
+172177,"Cheese, brie",1 cup sliced/cubed,144.0,236.59,0.609,SR Legacy
+168878,"Rice, white, long-grain, regular, enriched, cooked",1 cup cooked,158.0,236.59,0.668,SR Legacy
+168883,"Rice, white, glutinous, unenriched, uncooked",1 cup uncooked,185.0,236.59,0.782,SR Legacy
+168931,"Rice, white, short-grain, raw, unenriched",1 cup uncooked,200.0,236.59,0.845,SR Legacy
+169726,"Wild rice, raw",1 cup uncooked,160.0,236.59,0.676,SR Legacy
+173734,"Beans, black, mature seeds, raw",1 cup dry,194.0,236.59,0.820,SR Legacy
+173744,"Beans, kidney, red, mature seeds, raw",1 cup dry,184.0,236.59,0.778,SR Legacy
+175202,"Beans, white, mature seeds, raw",1 cup dry,202.0,236.59,0.854,SR Legacy
+173756,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",1 cup dry,200.0,236.59,0.845,SR Legacy
+170162,"Nuts, cashew nuts, raw",1 cup whole,130.0,236.59,0.549,SR Legacy
+170184,"Nuts, pistachio nuts, raw",1 cup shelled,123.0,236.59,0.520,SR Legacy
+170591,"Nuts, pine nuts, dried",1 cup,135.0,236.59,0.571,SR Legacy
+170178,"Nuts, macadamia nuts, raw",1 cup whole,134.0,236.59,0.566,SR Legacy
+170569,"Nuts, brazilnuts, dried, unblanched",1 cup whole,133.0,236.59,0.562,SR Legacy
+168588,"Nuts, almond butter, plain, without salt added",1 cup,250.0,236.59,1.057,SR Legacy
+170163,"Nuts, cashew butter, plain, without salt added",1 cup,256.0,236.59,1.082,SR Legacy
+175040,"Leavening agents, baking soda",1 tsp,4.6,4.93,0.933,SR Legacy
+175041,"Leavening agents, cream of tartar",1 tsp,3.0,4.93,0.609,SR Legacy
+170931,"Spices, pepper, black",1 tsp ground,2.3,4.93,0.467,SR Legacy
+170933,"Spices, pepper, white",1 tsp ground,2.4,4.93,0.487,SR Legacy
+171320,"Spices, cinnamon, ground",1 tsp,2.6,4.93,0.527,SR Legacy
+171326,"Spices, nutmeg, ground",1 tsp,2.2,4.93,0.446,SR Legacy
+171315,"Spices, allspice, ground",1 tsp,1.9,4.93,0.385,SR Legacy
+170926,"Spices, ginger, ground",1 tsp,1.8,4.93,0.365,SR Legacy
+171325,"Spices, garlic powder",1 tsp,3.1,4.93,0.629,SR Legacy
+171327,"Spices, onion powder",1 tsp,2.4,4.93,0.487,SR Legacy
+171329,"Spices, paprika",1 tsp,2.3,4.93,0.467,SR Legacy
+171319,"Spices, chili powder",1 tsp,2.7,4.93,0.548,SR Legacy
+170932,"Spices, pepper, red or cayenne",1 tsp,1.8,4.93,0.365,SR Legacy
+170923,"Spices, cumin seed",1 tsp ground,2.1,4.93,0.426,SR Legacy
+171321,"Spices, cloves, ground",1 tsp,2.1,4.93,0.426,SR Legacy
+170919,"Spices, cardamom",1 tsp ground,2.0,4.93,0.406,SR Legacy
+170922,"Spices, coriander seed",1 tsp ground,1.8,4.93,0.365,SR Legacy
+172231,"Spices, turmeric, ground",1 tsp,3.0,4.93,0.609,SR Legacy
+170924,"Spices, curry powder",1 tsp,2.0,4.93,0.406,SR Legacy
+170929,"Spices, mustard seed, ground",1 tsp,2.0,4.93,0.406,SR Legacy
+171323,"Spices, fennel seed",1 tsp whole,2.0,4.93,0.406,SR Legacy
+170918,"Spices, caraway seed",1 tsp whole,2.1,4.93,0.426,SR Legacy
+170920,"Spices, celery seed",1 tsp whole,2.0,4.93,0.406,SR Legacy
+171328,"Spices, oregano, dried",1 tsp leaves,1.0,4.93,0.203,SR Legacy
+170938,"Spices, thyme, dried",1 tsp leaves,1.4,4.93,0.284,SR Legacy
+171333,"Spices, rosemary, dried",1 tsp leaves,1.2,4.93,0.243,SR Legacy
+171331,"Spices, poultry seasoning",1 tsp,1.5,4.93,0.304,SR Legacy
+171332,"Spices, pumpkin pie spice",1 tsp,1.7,4.93,0.345,SR Legacy
+170459,"Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",1 cup,262.0,236.59,1.107,SR Legacy
+170501,"Tomatoes, crushed, canned",1 cup,242.0,236.59,1.023,SR Legacy

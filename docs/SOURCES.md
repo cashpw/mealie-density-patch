@@ -29,9 +29,16 @@ density_g_per_ml = grams_per_tsp    / 4.92892159
 
 Using Mealie's exact cup constant keeps round-trip conversions accurate within Mealie's 2.5% metric rounding step (`0.25 cup * 236.5882365 ml * 0.507 g/ml = 29.99 g`, which rounds cleanly to `30 g`).
 
+## Embedded primary references
+
+Open and public-domain primary references live in [sources/README.md](../sources/README.md):
+
+- [sources/fao-infoods-density-database-v2-2012.pdf](../sources/fao-infoods-density-database-v2-2012.pdf): Official FAO/INFOODS Density Database v2.0 (2012)
+- [sources/usda-fdc-reference-extract.csv](../sources/usda-fdc-reference-extract.csv): Public-domain (CC0 1.0) USDA FoodData Central SR Legacy reference extract covering 54 core USDA-sourced rows
+
 ## Copyright hygiene
 
-Facts and physical measurements (such as the gram weight of a cup of flour or a teaspoon of cinnamon) are non-copyrightable data. Rather than scraping third-party HTML tables or copying prose descriptions, this repository maintains a hand-curated CSV built from public-domain USDA and FAO/INFOODS tables plus standard baking anchor weights, with source provenance recorded on every row.
+Facts and physical measurements (such as the gram weight of a cup of flour or a teaspoon of cinnamon) are non-copyrightable data. Rather than scraping or mirroring King Arthur Baking's copyrighted HTML chart into a public repository, this repository embeds only public-domain USDA and FAO/INFOODS references under [sources/](../sources/README.md) and cites King Arthur Baking (`https://www.kingarthurbaking.com/learn/ingredient-weight-chart`) by URL alongside factual row-level ratios in [data/densities.csv](../data/densities.csv).
 
 ## Core offline anchor table
 
